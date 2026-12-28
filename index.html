@@ -20,7 +20,7 @@ h2{margin:0;font:700 19px 'Space Grotesk',sans-serif;flex:1;white-space:nowrap}
 .tag{font-size:11px;font-weight:600;letter-spacing:.08em;padding:4px 8px;border-radius:6px;border:1px solid;white-space:nowrap}
 .hold .n{background:#4DA3FF}.hold .tag{color:#7DBCFF;border-color:#2C5A8F}
 .fail .n{background:#FF8A4C}.fail .tag{color:#FFA574;border-color:#8A4A2C}
-.chart{display:block;width:100%;height:210px;background:#0D1220;border-radius:10px}
+.chart{display:block;width:100%;height:240px;background:#0D1220;border-radius:10px}
 .chart text{font:500 13px Inter,sans-serif;fill:#C5CEDD}
 dl{margin:0;display:grid;grid-template-columns:72px minmax(0,1fr);gap:9px 12px;font-size:14.5px;line-height:1.42}
 dt{font-size:11px;font-weight:600;letter-spacing:.08em;color:#8F9BB0;padding-top:3px}
@@ -30,14 +30,14 @@ dd{margin:0;color:#D5DCE8}
 .row b{font-weight:600;white-space:nowrap}
 
 html,body{height:100%;overflow:hidden;background:#090D15}
-#sheet{position:absolute;left:50%;top:50%;width:1600px;height:1150px;transform-origin:center;transform:translate(-50%,-50%) scale(var(--s,1))}
-@page{size:1600px 1150px;margin:0}
-@media print{html,body{width:1600px;height:1150px}*{-webkit-print-color-adjust:exact;print-color-adjust:exact}#sheet{left:0;top:0;transform:none}}
+#sheet{position:absolute;left:50%;top:50%;width:1600px;height:1210px;transform-origin:center;transform:translate(-50%,-50%) scale(var(--s,1))}
+@page{size:1600px 1210px;margin:0}
+@media print{html,body{width:1600px;height:1210px}*{-webkit-print-color-adjust:exact;print-color-adjust:exact}#sheet{left:0;top:0;transform:none}}
 </style>
 </head>
 <body>
 <div id="sheet">
-<div style="width:1600px;height:1150px;box-sizing:border-box;padding:44px 48px;background:#090D15;color:#EEF1F7;font-family:Inter,sans-serif;display:flex;flex-direction:column;gap:24px">
+<div style="width:1600px;height:1210px;box-sizing:border-box;padding:44px 48px;background:#090D15;color:#EEF1F7;font-family:Inter,sans-serif;display:flex;flex-direction:column;gap:24px">
 <header style="display:flex;justify-content:space-between;align-items:flex-end;gap:32px;border-bottom:1px solid #232D42;padding-bottom:20px">
 <div style="display:flex;flex-direction:column;gap:8px">
 <div style="font-size:12px;font-weight:600;letter-spacing:.2em;color:#F2C94C">STUDY SHEET · PRICE AT A KEY LEVEL</div>
@@ -56,33 +56,29 @@ html,body{height:100%;overflow:hidden;background:#090D15}
 
 <section class="card fail">
 <div class="h"><span class="n">1</span><h2>Anaemic Bounce</h2><span class="tag">FAILS</span></div>
-<svg class="chart" viewBox="0 0 440 210" role="img" aria-label="Price falls to the level, bounces weakly, then breaks lower">
-<line x1="0" y1="118" x2="440" y2="118" stroke="#F2C94C" stroke-width="2" stroke-dasharray="7 6"></line>
-<line x1="76" y1="13" x2="76" y2="47" stroke="#EF5350" stroke-width="2"></line>
-<rect x="67.5" y="18" width="17" height="22" rx="1.5" fill="#EF5350"></rect>
-<line x1="108" y1="32" x2="108" y2="64" stroke="#EF5350" stroke-width="2"></line>
-<rect x="99.5" y="40" width="17" height="20" rx="1.5" fill="#EF5350"></rect>
-<line x1="140" y1="50" x2="140" y2="68" stroke="#26A69A" stroke-width="2"></line>
-<rect x="131.5" y="54" width="17" height="6" rx="1.5" fill="#26A69A"></rect>
-<line x1="172" y1="47" x2="172" y2="85" stroke="#EF5350" stroke-width="2"></line>
-<rect x="163.5" y="54" width="17" height="26" rx="1.5" fill="#EF5350"></rect>
-<line x1="204" y1="75" x2="204" y2="118" stroke="#EF5350" stroke-width="2"></line>
-<rect x="195.5" y="80" width="17" height="24" rx="1.5" fill="#EF5350"></rect>
-<line x1="236" y1="68" x2="236" y2="108" stroke="#26A69A" stroke-width="2"></line>
-<rect x="227.5" y="96" width="17" height="8" rx="1.5" fill="#26A69A"></rect>
-<line x1="268" y1="92" x2="268" y2="142" stroke="#EF5350" stroke-width="2"></line>
-<rect x="259.5" y="96" width="17" height="38" rx="1.5" fill="#EF5350"></rect>
-<line x1="300" y1="127" x2="300" y2="161" stroke="#EF5350" stroke-width="2"></line>
-<rect x="291.5" y="134" width="17" height="22" rx="1.5" fill="#EF5350"></rect>
-<line x1="332" y1="151" x2="332" y2="181" stroke="#EF5350" stroke-width="2"></line>
-<rect x="323.5" y="156" width="17" height="18" rx="1.5" fill="#EF5350"></rect>
-<line x1="364" y1="166" x2="364" y2="196" stroke="#EF5350" stroke-width="2"></line>
-<rect x="355.5" y="174" width="17" height="18" rx="1.5" fill="#EF5350"></rect>
-<circle cx="236" cy="68" r="11" fill="none" stroke="#EEF1F7" stroke-width="2"></circle>
-<text x="254" y="72" text-anchor="start">One-candle weak bounce</text>
+<svg class="chart" viewBox="0 0 440 240" role="img" aria-label="Price falls to the level, bounces weakly, then breaks lower">
+<line x1="0" y1="124" x2="440" y2="124" stroke="#F2C94C" stroke-width="2" stroke-dasharray="7 6"></line>
+<line x1="118.5" y1="11" x2="118.5" y2="41" stroke="#EF5350" stroke-width="2"></line>
+<rect x="109.5" y="18" width="18" height="18" rx="1.5" fill="#EF5350"></rect>
+<line x1="147.5" y1="31" x2="147.5" y2="62" stroke="#EF5350" stroke-width="2"></line>
+<rect x="138.5" y="36" width="18" height="18" rx="1.5" fill="#EF5350"></rect>
+<line x1="176.5" y1="39" x2="176.5" y2="58" stroke="#26A69A" stroke-width="2"></line>
+<rect x="167.5" y="45" width="18" height="9" rx="1.5" fill="#26A69A"></rect>
+<line x1="205.5" y1="41" x2="205.5" y2="76" stroke="#EF5350" stroke-width="2"></line>
+<rect x="196.5" y="45" width="18" height="25" rx="1.5" fill="#EF5350"></rect>
+<line x1="234.5" y1="64" x2="234.5" y2="97" stroke="#EF5350" stroke-width="2"></line>
+<rect x="225.5" y="70" width="18" height="22" rx="1.5" fill="#EF5350"></rect>
+<line x1="263.5" y1="88" x2="263.5" y2="126" stroke="#EF5350" stroke-width="2"></line>
+<rect x="254.5" y="92" width="18" height="26" rx="1.5" fill="#EF5350"></rect>
+<line x1="292.5" y1="75" x2="292.5" y2="122" stroke="#26A69A" stroke-width="2"></line>
+<rect x="283.5" y="109" width="18" height="9" rx="1.5" fill="#26A69A"></rect>
+<line x1="321.5" y1="106" x2="321.5" y2="162" stroke="#EF5350" stroke-width="2"></line>
+<rect x="312.5" y="109" width="18" height="47" rx="1.5" fill="#EF5350"></rect>
+<circle cx="292.5" cy="75" r="10" fill="none" stroke="#EEF1F7" stroke-width="2"></circle>
+<text x="306.5" y="74" text-anchor="start">Weak bounce</text>
 <g>
-<rect x="8" y="146" width="100" height="56" rx="7" fill="#161E30" stroke="#33405C"></rect>
-<g transform="translate(14,151) scale(0.2,0.22)">
+<rect x="8" y="176" width="100" height="56" rx="7" fill="#161E30" stroke="#33405C"></rect>
+<g transform="translate(14,181) scale(0.2,0.22)">
 <line x1="0" y1="118" x2="440" y2="118" stroke="#F2C94C" stroke-width="7" stroke-dasharray="24 18"></line>
 <polyline points="40,18 178,118 215,86 380,190" fill="none" stroke="#FF8A4C" stroke-width="13" stroke-linejoin="round" stroke-linecap="round"></polyline>
 <polygon points="388,195 346,193 368,158" fill="#FF8A4C"></polygon>
@@ -91,40 +87,43 @@ html,body{height:100%;overflow:hidden;background:#090D15}
 </svg>
 <dl>
 <dt>SPOT IT</dt><dd>The candle after the first touch bounces weakly and is sold straight back.</dd>
-<dt>CONFIRM</dt><dd>Within a few candles, price closes below the level.</dd>
+<dt>CONFIRM</dt><dd>The very next candle takes price back through the level.</dd>
 <dt>TRAP</dt><dd>Holding a long and hoping the weak bounce grows.</dd>
 </dl>
 </section>
 
 <section class="card hold">
 <div class="h"><span class="n">2</span><h2>Full Reversal</h2><span class="tag">HOLDS</span></div>
-<svg class="chart" viewBox="0 0 440 210" role="img" aria-label="Price falls to the level and reverses sharply upward">
-<line x1="0" y1="118" x2="440" y2="118" stroke="#F2C94C" stroke-width="2" stroke-dasharray="7 6"></line>
-<line x1="98.5" y1="13" x2="98.5" y2="47" stroke="#EF5350" stroke-width="2"></line>
-<rect x="91" y="18" width="15" height="22" rx="1.5" fill="#EF5350"></rect>
-<line x1="125.5" y1="32" x2="125.5" y2="66" stroke="#EF5350" stroke-width="2"></line>
-<rect x="118" y="40" width="15" height="22" rx="1.5" fill="#EF5350"></rect>
-<line x1="152.5" y1="52" x2="152.5" y2="70" stroke="#26A69A" stroke-width="2"></line>
-<rect x="145" y="56" width="15" height="6" rx="1.5" fill="#26A69A"></rect>
-<line x1="179.5" y1="49" x2="179.5" y2="89" stroke="#EF5350" stroke-width="2"></line>
-<rect x="172" y="56" width="15" height="28" rx="1.5" fill="#EF5350"></rect>
-<line x1="206.5" y1="79" x2="206.5" y2="118" stroke="#EF5350" stroke-width="2"></line>
-<rect x="199" y="84" width="15" height="24" rx="1.5" fill="#EF5350"></rect>
-<line x1="233.5" y1="80" x2="233.5" y2="112" stroke="#26A69A" stroke-width="2"></line>
-<rect x="226" y="88" width="15" height="20" rx="1.5" fill="#26A69A"></rect>
-<line x1="260.5" y1="58" x2="260.5" y2="96" stroke="#26A69A" stroke-width="2"></line>
-<rect x="253" y="62" width="15" height="26" rx="1.5" fill="#26A69A"></rect>
-<line x1="287.5" y1="55" x2="287.5" y2="73" stroke="#EF5350" stroke-width="2"></line>
-<rect x="280" y="62" width="15" height="6" rx="1.5" fill="#EF5350"></rect>
-<line x1="314.5" y1="37" x2="314.5" y2="75" stroke="#26A69A" stroke-width="2"></line>
-<rect x="307" y="42" width="15" height="26" rx="1.5" fill="#26A69A"></rect>
-<line x1="341.5" y1="16" x2="341.5" y2="46" stroke="#26A69A" stroke-width="2"></line>
-<rect x="334" y="24" width="15" height="18" rx="1.5" fill="#26A69A"></rect>
-<circle cx="206.5" cy="118" r="11" fill="none" stroke="#EEF1F7" stroke-width="2"></circle>
-<text x="206.5" y="150" text-anchor="middle">Sharp rejection</text>
+<svg class="chart" viewBox="0 0 440 240" role="img" aria-label="Price falls to the level and reverses sharply upward">
+<line x1="0" y1="170" x2="440" y2="170" stroke="#F2C94C" stroke-width="2" stroke-dasharray="7 6"></line>
+<line x1="75.0" y1="42" x2="75.0" y2="73" stroke="#EF5350" stroke-width="2"></line>
+<rect x="66.0" y="48" width="18" height="20" rx="1.5" fill="#EF5350"></rect>
+<line x1="104.0" y1="63" x2="104.0" y2="93" stroke="#EF5350" stroke-width="2"></line>
+<rect x="95.0" y="68" width="18" height="18" rx="1.5" fill="#EF5350"></rect>
+<line x1="133.0" y1="70" x2="133.0" y2="90" stroke="#26A69A" stroke-width="2"></line>
+<rect x="124.0" y="77" width="18" height="9" rx="1.5" fill="#26A69A"></rect>
+<line x1="162.0" y1="73" x2="162.0" y2="112" stroke="#EF5350" stroke-width="2"></line>
+<rect x="153.0" y="77" width="18" height="29" rx="1.5" fill="#EF5350"></rect>
+<line x1="191.0" y1="100" x2="191.0" y2="139" stroke="#EF5350" stroke-width="2"></line>
+<rect x="182.0" y="106" width="18" height="28" rx="1.5" fill="#EF5350"></rect>
+<line x1="220.0" y1="130" x2="220.0" y2="186" stroke="#EF5350" stroke-width="2"></line>
+<rect x="211.0" y="134" width="18" height="26" rx="1.5" fill="#EF5350"></rect>
+<line x1="249.0" y1="85" x2="249.0" y2="164" stroke="#26A69A" stroke-width="2"></line>
+<rect x="240.0" y="90" width="18" height="70" rx="1.5" fill="#26A69A"></rect>
+<line x1="278.0" y1="52" x2="278.0" y2="95" stroke="#26A69A" stroke-width="2"></line>
+<rect x="269.0" y="58" width="18" height="32" rx="1.5" fill="#26A69A"></rect>
+<line x1="307.0" y1="52" x2="307.0" y2="73" stroke="#EF5350" stroke-width="2"></line>
+<rect x="298.0" y="58" width="18" height="9" rx="1.5" fill="#EF5350"></rect>
+<line x1="336.0" y1="35" x2="336.0" y2="71" stroke="#26A69A" stroke-width="2"></line>
+<rect x="327.0" y="40" width="18" height="27" rx="1.5" fill="#26A69A"></rect>
+<line x1="365.0" y1="16" x2="365.0" y2="46" stroke="#26A69A" stroke-width="2"></line>
+<rect x="356.0" y="22" width="18" height="18" rx="1.5" fill="#26A69A"></rect>
+<circle cx="220.0" cy="186" r="10" fill="none" stroke="#EEF1F7" stroke-width="2"></circle>
+<text x="220.0" y="218" text-anchor="middle">Sharp rejection</text>
+<text x="265.0" y="140" text-anchor="start">Go</text>
 <g>
-<rect x="8" y="146" width="100" height="56" rx="7" fill="#161E30" stroke="#33405C"></rect>
-<g transform="translate(14,151) scale(0.2,0.22)">
+<rect x="8" y="176" width="100" height="56" rx="7" fill="#161E30" stroke="#33405C"></rect>
+<g transform="translate(14,181) scale(0.2,0.22)">
 <line x1="0" y1="118" x2="440" y2="118" stroke="#F2C94C" stroke-width="7" stroke-dasharray="24 18"></line>
 <polyline points="60,18 220,116 390,24" fill="none" stroke="#4DA3FF" stroke-width="13" stroke-linejoin="round" stroke-linecap="round"></polyline>
 <polygon points="399,19 376,55 356,19" fill="#4DA3FF"></polygon>
@@ -133,41 +132,50 @@ html,body{height:100%;overflow:hidden;background:#090D15}
 </svg>
 <dl>
 <dt>SPOT IT</dt><dd>Level is tagged and rejected with force, with no lingering.</dd>
-<dt>CONFIRM</dt><dd>Strong move away that takes out the last lower high.</dd>
+<dt>CONFIRM</dt><dd>Large up candles drive away and take out the last lower high.</dd>
 <dt>TRAP</dt><dd>Waiting for a second touch that may never come.</dd>
 </dl>
 </section>
 
 <section class="card fail">
 <div class="h"><span class="n">3</span><h2>Break, Backtest, Go</h2><span class="tag">FAILS</span></div>
-<svg class="chart" viewBox="0 0 440 210" role="img" aria-label="Price breaks below the level, retests it from underneath, then continues lower">
-<line x1="0" y1="92" x2="440" y2="92" stroke="#F2C94C" stroke-width="2" stroke-dasharray="7 6"></line>
-<line x1="76" y1="13" x2="76" y2="43" stroke="#EF5350" stroke-width="2"></line>
-<rect x="67.5" y="18" width="17" height="18" rx="1.5" fill="#EF5350"></rect>
-<line x1="108" y1="28" x2="108" y2="60" stroke="#EF5350" stroke-width="2"></line>
-<rect x="99.5" y="36" width="17" height="20" rx="1.5" fill="#EF5350"></rect>
-<line x1="140" y1="46" x2="140" y2="64" stroke="#26A69A" stroke-width="2"></line>
-<rect x="131.5" y="50" width="17" height="6" rx="1.5" fill="#26A69A"></rect>
-<line x1="172" y1="43" x2="172" y2="77" stroke="#EF5350" stroke-width="2"></line>
-<rect x="163.5" y="50" width="17" height="22" rx="1.5" fill="#EF5350"></rect>
-<line x1="204" y1="67" x2="204" y2="125" stroke="#EF5350" stroke-width="2"></line>
-<rect x="195.5" y="72" width="17" height="46" rx="1.5" fill="#EF5350"></rect>
-<line x1="236" y1="92" x2="236" y2="122" stroke="#26A69A" stroke-width="2"></line>
-<rect x="227.5" y="100" width="17" height="18" rx="1.5" fill="#26A69A"></rect>
-<line x1="268" y1="96" x2="268" y2="136" stroke="#EF5350" stroke-width="2"></line>
-<rect x="259.5" y="100" width="17" height="28" rx="1.5" fill="#EF5350"></rect>
-<line x1="300" y1="121" x2="300" y2="157" stroke="#EF5350" stroke-width="2"></line>
-<rect x="291.5" y="128" width="17" height="24" rx="1.5" fill="#EF5350"></rect>
-<line x1="332" y1="147" x2="332" y2="177" stroke="#EF5350" stroke-width="2"></line>
-<rect x="323.5" y="152" width="17" height="18" rx="1.5" fill="#EF5350"></rect>
-<line x1="364" y1="162" x2="364" y2="194" stroke="#EF5350" stroke-width="2"></line>
-<rect x="355.5" y="170" width="17" height="20" rx="1.5" fill="#EF5350"></rect>
-<circle cx="236" cy="92" r="11" fill="none" stroke="#EEF1F7" stroke-width="2"></circle>
-<text x="250" y="68" text-anchor="start">Quick backtest, then reject</text>
-<text x="186" y="130" text-anchor="end">Break</text>
+<svg class="chart" viewBox="0 0 440 240" role="img" aria-label="Price breaks below the level, retests it from underneath, then continues lower">
+<line x1="0" y1="100" x2="440" y2="100" stroke="#F2C94C" stroke-width="2" stroke-dasharray="7 6"></line>
+<line x1="31.5" y1="8" x2="31.5" y2="35" stroke="#EF5350" stroke-width="2"></line>
+<rect x="22.5" y="14" width="18" height="16" rx="1.5" fill="#EF5350"></rect>
+<line x1="60.5" y1="25" x2="60.5" y2="51" stroke="#EF5350" stroke-width="2"></line>
+<rect x="51.5" y="30" width="18" height="13" rx="1.5" fill="#EF5350"></rect>
+<line x1="89.5" y1="28" x2="89.5" y2="47" stroke="#26A69A" stroke-width="2"></line>
+<rect x="80.5" y="34" width="18" height="9" rx="1.5" fill="#26A69A"></rect>
+<line x1="118.5" y1="30" x2="118.5" y2="64" stroke="#EF5350" stroke-width="2"></line>
+<rect x="109.5" y="34" width="18" height="24" rx="1.5" fill="#EF5350"></rect>
+<line x1="147.5" y1="52" x2="147.5" y2="89" stroke="#EF5350" stroke-width="2"></line>
+<rect x="138.5" y="58" width="18" height="26" rx="1.5" fill="#EF5350"></rect>
+<line x1="176.5" y1="81" x2="176.5" y2="146" stroke="#EF5350" stroke-width="2"></line>
+<rect x="167.5" y="84" width="18" height="54" rx="1.5" fill="#EF5350"></rect>
+<line x1="205.5" y1="134" x2="205.5" y2="161" stroke="#EF5350" stroke-width="2"></line>
+<rect x="196.5" y="138" width="18" height="14" rx="1.5" fill="#EF5350"></rect>
+<line x1="234.5" y1="128" x2="234.5" y2="155" stroke="#26A69A" stroke-width="2"></line>
+<rect x="225.5" y="132" width="18" height="20" rx="1.5" fill="#26A69A"></rect>
+<line x1="263.5" y1="100" x2="263.5" y2="136" stroke="#26A69A" stroke-width="2"></line>
+<rect x="254.5" y="113" width="18" height="19" rx="1.5" fill="#26A69A"></rect>
+<line x1="292.5" y1="110" x2="292.5" y2="156" stroke="#EF5350" stroke-width="2"></line>
+<rect x="283.5" y="113" width="18" height="37" rx="1.5" fill="#EF5350"></rect>
+<line x1="321.5" y1="146" x2="321.5" y2="185" stroke="#EF5350" stroke-width="2"></line>
+<rect x="312.5" y="150" width="18" height="28" rx="1.5" fill="#EF5350"></rect>
+<line x1="350.5" y1="162" x2="350.5" y2="183" stroke="#26A69A" stroke-width="2"></line>
+<rect x="341.5" y="168" width="18" height="10" rx="1.5" fill="#26A69A"></rect>
+<line x1="379.5" y1="164" x2="379.5" y2="208" stroke="#EF5350" stroke-width="2"></line>
+<rect x="370.5" y="168" width="18" height="34" rx="1.5" fill="#EF5350"></rect>
+<line x1="408.5" y1="197" x2="408.5" y2="227" stroke="#EF5350" stroke-width="2"></line>
+<rect x="399.5" y="202" width="18" height="18" rx="1.5" fill="#EF5350"></rect>
+<circle cx="263.5" cy="100" r="10" fill="none" stroke="#EEF1F7" stroke-width="2"></circle>
+<text x="160.5" y="130" text-anchor="end">Break</text>
+<text x="271.5" y="74" text-anchor="start">Backtest</text>
+<text x="306.5" y="126" text-anchor="start">Go</text>
 <g>
-<rect x="8" y="146" width="100" height="56" rx="7" fill="#161E30" stroke="#33405C"></rect>
-<g transform="translate(14,151) scale(0.2,0.22)">
+<rect x="8" y="176" width="100" height="56" rx="7" fill="#161E30" stroke="#33405C"></rect>
+<g transform="translate(14,181) scale(0.2,0.22)">
 <line x1="0" y1="92" x2="440" y2="92" stroke="#F2C94C" stroke-width="7" stroke-dasharray="24 18"></line>
 <polyline points="40,18 205,150 260,94 385,190" fill="none" stroke="#FF8A4C" stroke-width="13" stroke-linejoin="round" stroke-linecap="round"></polyline>
 <polygon points="393,196 351,190 376,157" fill="#FF8A4C"></polygon>
@@ -175,41 +183,47 @@ html,body{height:100%;overflow:hidden;background:#090D15}
 </g>
 </svg>
 <dl>
-<dt>SPOT IT</dt><dd>Clean break, then a quick return to the underside within a candle or two.</dd>
-<dt>CONFIRM</dt><dd>Immediate rejection at the backtest, then a new low.</dd>
+<dt>SPOT IT</dt><dd>Large candle closes through, then a small pullback to the underside.</dd>
+<dt>CONFIRM</dt><dd>Wick rejects at the level, then price expands to new lows.</dd>
 <dt>TRAP</dt><dd>Chasing the break at its low instead of waiting.</dd>
 </dl>
 </section>
 
 <section class="card hold">
 <div class="h"><span class="n">4</span><h2>Break, Reclaim, Backtest, Go</h2><span class="tag">HOLDS</span></div>
-<svg class="chart" viewBox="0 0 440 210" role="img" aria-label="Price breaks below the level, reclaims it, retests it from above, then rallies">
-<line x1="0" y1="118" x2="440" y2="118" stroke="#F2C94C" stroke-width="2" stroke-dasharray="7 6"></line>
-<line x1="92" y1="13" x2="92" y2="53" stroke="#EF5350" stroke-width="2"></line>
-<rect x="83.5" y="18" width="17" height="28" rx="1.5" fill="#EF5350"></rect>
-<line x1="124" y1="38" x2="124" y2="78" stroke="#EF5350" stroke-width="2"></line>
-<rect x="115.5" y="46" width="17" height="28" rx="1.5" fill="#EF5350"></rect>
-<line x1="156" y1="70" x2="156" y2="108" stroke="#EF5350" stroke-width="2"></line>
-<rect x="147.5" y="74" width="17" height="26" rx="1.5" fill="#EF5350"></rect>
-<line x1="188" y1="93" x2="188" y2="147" stroke="#EF5350" stroke-width="2"></line>
-<rect x="179.5" y="100" width="17" height="42" rx="1.5" fill="#EF5350"></rect>
-<line x1="220" y1="95" x2="220" y2="149" stroke="#26A69A" stroke-width="2"></line>
-<rect x="211.5" y="100" width="17" height="42" rx="1.5" fill="#26A69A"></rect>
-<line x1="252" y1="92" x2="252" y2="118" stroke="#EF5350" stroke-width="2"></line>
-<rect x="243.5" y="100" width="17" height="12" rx="1.5" fill="#EF5350"></rect>
-<line x1="284" y1="80" x2="284" y2="120" stroke="#26A69A" stroke-width="2"></line>
-<rect x="275.5" y="84" width="17" height="28" rx="1.5" fill="#26A69A"></rect>
-<line x1="316" y1="51" x2="316" y2="89" stroke="#26A69A" stroke-width="2"></line>
-<rect x="307.5" y="58" width="17" height="26" rx="1.5" fill="#26A69A"></rect>
-<line x1="348" y1="31" x2="348" y2="65" stroke="#26A69A" stroke-width="2"></line>
-<rect x="339.5" y="36" width="17" height="22" rx="1.5" fill="#26A69A"></rect>
-<circle cx="252" cy="118" r="11" fill="none" stroke="#EEF1F7" stroke-width="2"></circle>
-<text x="260" y="156" text-anchor="start">Backtest holds</text>
-<text x="188" y="186" text-anchor="middle">False break</text>
-<text x="220" y="78" text-anchor="middle">Reclaim</text>
+<svg class="chart" viewBox="0 0 440 240" role="img" aria-label="Price breaks below the level, reclaims it, retests it from above, then rallies">
+<line x1="0" y1="132" x2="440" y2="132" stroke="#F2C94C" stroke-width="2" stroke-dasharray="7 6"></line>
+<line x1="89.5" y1="16" x2="89.5" y2="49" stroke="#EF5350" stroke-width="2"></line>
+<rect x="80.5" y="22" width="18" height="22" rx="1.5" fill="#EF5350"></rect>
+<line x1="118.5" y1="39" x2="118.5" y2="75" stroke="#EF5350" stroke-width="2"></line>
+<rect x="109.5" y="44" width="18" height="24" rx="1.5" fill="#EF5350"></rect>
+<line x1="147.5" y1="64" x2="147.5" y2="98" stroke="#EF5350" stroke-width="2"></line>
+<rect x="138.5" y="68" width="18" height="24" rx="1.5" fill="#EF5350"></rect>
+<line x1="176.5" y1="87" x2="176.5" y2="123" stroke="#EF5350" stroke-width="2"></line>
+<rect x="167.5" y="92" width="18" height="26" rx="1.5" fill="#EF5350"></rect>
+<line x1="205.5" y1="114" x2="205.5" y2="192" stroke="#EF5350" stroke-width="2"></line>
+<rect x="196.5" y="118" width="18" height="66" rx="1.5" fill="#EF5350"></rect>
+<line x1="234.5" y1="86" x2="234.5" y2="189" stroke="#26A69A" stroke-width="2"></line>
+<rect x="225.5" y="90" width="18" height="94" rx="1.5" fill="#26A69A"></rect>
+<line x1="263.5" y1="85" x2="263.5" y2="131" stroke="#EF5350" stroke-width="2"></line>
+<rect x="254.5" y="90" width="18" height="18" rx="1.5" fill="#EF5350"></rect>
+<line x1="292.5" y1="86" x2="292.5" y2="127" stroke="#26A69A" stroke-width="2"></line>
+<rect x="283.5" y="92" width="18" height="16" rx="1.5" fill="#26A69A"></rect>
+<line x1="321.5" y1="38" x2="321.5" y2="97" stroke="#26A69A" stroke-width="2"></line>
+<rect x="312.5" y="44" width="18" height="48" rx="1.5" fill="#26A69A"></rect>
+<line x1="350.5" y1="10" x2="350.5" y2="49" stroke="#26A69A" stroke-width="2"></line>
+<rect x="341.5" y="18" width="18" height="26" rx="1.5" fill="#26A69A"></rect>
+<line x1="171.5" y1="210" x2="201.5" y2="190" stroke="#C5CEDD" stroke-width="1.2"></line><circle cx="201.5" cy="190" r="2.5" fill="#EEF1F7"></circle>
+<line x1="200.5" y1="50" x2="228.5" y2="85" stroke="#C5CEDD" stroke-width="1.2"></line><circle cx="228.5" cy="85" r="2.5" fill="#EEF1F7"></circle>
+<line x1="285.5" y1="176" x2="265.5" y2="135" stroke="#C5CEDD" stroke-width="1.2"></line><circle cx="265.5" cy="135" r="2.5" fill="#EEF1F7"></circle>
+<line x1="284.5" y1="50" x2="291.5" y2="84" stroke="#C5CEDD" stroke-width="1.2"></line><circle cx="291.5" cy="84" r="2.5" fill="#EEF1F7"></circle>
+<text x="169.5" y="216" text-anchor="end">Break</text>
+<text x="200.5" y="46" text-anchor="end">Reclaim</text>
+<text x="275.5" y="188" text-anchor="start">Backtest</text>
+<text x="288.5" y="44" text-anchor="end">Go</text>
 <g>
-<rect x="8" y="146" width="100" height="56" rx="7" fill="#161E30" stroke="#33405C"></rect>
-<g transform="translate(14,151) scale(0.2,0.22)">
+<rect x="332" y="176" width="100" height="56" rx="7" fill="#161E30" stroke="#33405C"></rect>
+<g transform="translate(338,181) scale(0.2,0.22)">
 <line x1="0" y1="118" x2="440" y2="118" stroke="#F2C94C" stroke-width="7" stroke-dasharray="24 18"></line>
 <polyline points="30,18 160,172 228,74 278,116 400,24" fill="none" stroke="#4DA3FF" stroke-width="13" stroke-linejoin="round" stroke-linecap="round"></polyline>
 <polygon points="408,18 391,57 366,24" fill="#4DA3FF"></polygon>
@@ -217,39 +231,37 @@ html,body{height:100%;overflow:hidden;background:#090D15}
 </g>
 </svg>
 <dl>
-<dt>SPOT IT</dt><dd>The break fails fast and price is back above within a candle or two.</dd>
-<dt>CONFIRM</dt><dd>A quick retest holds as support, then price clears the reclaim high.</dd>
+<dt>SPOT IT</dt><dd>One candle breaks the level and the next takes it straight back.</dd>
+<dt>CONFIRM</dt><dd>A wick backtests the level and holds, then price goes.</dd>
 <dt>TRAP</dt><dd>Staying short after the level has been reclaimed.</dd>
 </dl>
 </section>
 
 <section class="card fail">
 <div class="h"><span class="n">5</span><h2>Straight Through</h2><span class="tag">FAILS</span></div>
-<svg class="chart" viewBox="0 0 440 210" role="img" aria-label="Price falls straight through the level without reacting">
-<line x1="0" y1="105" x2="440" y2="105" stroke="#F2C94C" stroke-width="2" stroke-dasharray="7 6"></line>
-<line x1="112" y1="13" x2="112" y2="41" stroke="#EF5350" stroke-width="2"></line>
-<rect x="104.5" y="18" width="15" height="16" rx="1.5" fill="#EF5350"></rect>
-<line x1="139" y1="26" x2="139" y2="56" stroke="#EF5350" stroke-width="2"></line>
-<rect x="131.5" y="34" width="15" height="18" rx="1.5" fill="#EF5350"></rect>
-<line x1="166" y1="42" x2="166" y2="60" stroke="#26A69A" stroke-width="2"></line>
-<rect x="158.5" y="46" width="15" height="6" rx="1.5" fill="#26A69A"></rect>
-<line x1="193" y1="39" x2="193" y2="71" stroke="#EF5350" stroke-width="2"></line>
-<rect x="185.5" y="46" width="15" height="20" rx="1.5" fill="#EF5350"></rect>
-<line x1="220" y1="61" x2="220" y2="93" stroke="#EF5350" stroke-width="2"></line>
-<rect x="212.5" y="66" width="15" height="20" rx="1.5" fill="#EF5350"></rect>
-<line x1="247" y1="78" x2="247" y2="140" stroke="#EF5350" stroke-width="2"></line>
-<rect x="239.5" y="86" width="15" height="50" rx="1.5" fill="#EF5350"></rect>
-<line x1="274" y1="132" x2="274" y2="164" stroke="#EF5350" stroke-width="2"></line>
-<rect x="266.5" y="136" width="15" height="20" rx="1.5" fill="#EF5350"></rect>
-<line x1="301" y1="149" x2="301" y2="177" stroke="#EF5350" stroke-width="2"></line>
-<rect x="293.5" y="156" width="15" height="16" rx="1.5" fill="#EF5350"></rect>
-<line x1="328" y1="167" x2="328" y2="199" stroke="#EF5350" stroke-width="2"></line>
-<rect x="320.5" y="172" width="15" height="20" rx="1.5" fill="#EF5350"></rect>
-<circle cx="247" cy="105" r="11" fill="none" stroke="#EEF1F7" stroke-width="2"></circle>
-<text x="267" y="92" text-anchor="start">No pause, no reaction</text>
+<svg class="chart" viewBox="0 0 440 240" role="img" aria-label="Price falls straight through the level without reacting">
+<line x1="0" y1="116" x2="440" y2="116" stroke="#F2C94C" stroke-width="2" stroke-dasharray="7 6"></line>
+<line x1="118.5" y1="12" x2="118.5" y2="37" stroke="#EF5350" stroke-width="2"></line>
+<rect x="109.5" y="18" width="18" height="14" rx="1.5" fill="#EF5350"></rect>
+<line x1="147.5" y1="27" x2="147.5" y2="53" stroke="#EF5350" stroke-width="2"></line>
+<rect x="138.5" y="32" width="18" height="14" rx="1.5" fill="#EF5350"></rect>
+<line x1="176.5" y1="31" x2="176.5" y2="50" stroke="#26A69A" stroke-width="2"></line>
+<rect x="167.5" y="37" width="18" height="9" rx="1.5" fill="#26A69A"></rect>
+<line x1="205.5" y1="32" x2="205.5" y2="60" stroke="#EF5350" stroke-width="2"></line>
+<rect x="196.5" y="37" width="18" height="17" rx="1.5" fill="#EF5350"></rect>
+<line x1="234.5" y1="50" x2="234.5" y2="75" stroke="#EF5350" stroke-width="2"></line>
+<rect x="225.5" y="54" width="18" height="16" rx="1.5" fill="#EF5350"></rect>
+<line x1="263.5" y1="64" x2="263.5" y2="90" stroke="#EF5350" stroke-width="2"></line>
+<rect x="254.5" y="70" width="18" height="16" rx="1.5" fill="#EF5350"></rect>
+<line x1="292.5" y1="83" x2="292.5" y2="177" stroke="#EF5350" stroke-width="2"></line>
+<rect x="283.5" y="86" width="18" height="86" rx="1.5" fill="#EF5350"></rect>
+<line x1="321.5" y1="169" x2="321.5" y2="228" stroke="#EF5350" stroke-width="2"></line>
+<rect x="312.5" y="172" width="18" height="52" rx="1.5" fill="#EF5350"></rect>
+<circle cx="292.5" cy="116" r="10" fill="none" stroke="#EEF1F7" stroke-width="2"></circle>
+<text x="308.5" y="130" text-anchor="start">Impulsive move</text>
 <g>
-<rect x="8" y="146" width="100" height="56" rx="7" fill="#161E30" stroke="#33405C"></rect>
-<g transform="translate(14,151) scale(0.2,0.22)">
+<rect x="8" y="176" width="100" height="56" rx="7" fill="#161E30" stroke="#33405C"></rect>
+<g transform="translate(14,181) scale(0.2,0.22)">
 <line x1="0" y1="105" x2="440" y2="105" stroke="#F2C94C" stroke-width="7" stroke-dasharray="24 18"></line>
 <polyline points="110,18 300,190" fill="none" stroke="#FF8A4C" stroke-width="13" stroke-linejoin="round" stroke-linecap="round"></polyline>
 <polygon points="307,197 266,187 293,157" fill="#FF8A4C"></polygon>
@@ -258,7 +270,7 @@ html,body{height:100%;overflow:hidden;background:#090D15}
 </svg>
 <dl>
 <dt>SPOT IT</dt><dd>Momentum slices through as if the level were not there.</dd>
-<dt>CONFIRM</dt><dd>Decisive close beyond the level and continuation.</dd>
+<dt>CONFIRM</dt><dd>Large candles blast through with no pause or pullback.</dd>
 <dt>TRAP</dt><dd>Fading the move with a resting order at the level.</dd>
 </dl>
 </section>
@@ -286,7 +298,7 @@ html,body{height:100%;overflow:hidden;background:#090D15}
 </div>
 </div>
 <script>
-function fit(){document.getElementById('sheet').style.setProperty('--s',Math.min(innerWidth/1600,innerHeight/1150))}
+function fit(){document.getElementById('sheet').style.setProperty('--s',Math.min(innerWidth/1600,innerHeight/1210))}
 addEventListener('resize',fit);fit();
 </script>
 </body>
